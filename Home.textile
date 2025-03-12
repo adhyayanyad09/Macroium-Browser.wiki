@@ -1,0 +1,76 @@
+Welcome to the Macroium-Browser wiki!
+Simple Python Web Browser Wiki
+Overview
+The Simple Python Web Browser is a minimal web browser built using PyQt5 and PyQtWebEngine. It includes essential features like basic navigation, an address bar, and support for opening web pages in a single tab.
+
+Features
+Single Tab Interface: A simple browser that opens a single tab with a default page (Google).
+Navigation:
+Back: Navigate back to the previous page.
+Forward: Navigate forward to the next page.
+Reload: Reload the current page.
+Address Bar: Type any URL to navigate to a different website.
+Requirements
+Before running the browser, ensure that you have the following installed:
+
+Python 3.x (latest version recommended).
+PyQt5: A set of Python bindings for Qt libraries.
+PyQtWebEngine: The web engine required to display web pages.
+Installation
+Step 1: Install Python 3
+If you haven't already installed Python, you can download it from the official Python website.
+
+Step 2: Install Dependencies
+To install the necessary dependencies (PyQt5 and PyQtWebEngine), open your terminal or command prompt and run:
+
+bash
+Copy code
+pip install PyQt5 PyQtWebEngine
+Running the Application
+Download or Clone the Repository:
+
+Download the Python script from this repository or copy the code into a file called simple_browser.py.
+Navigate to the Directory: Open your terminal or command prompt and go to the directory where simple_browser.py is located.
+
+Run the Script:
+
+bash
+Copy code
+python simple_browser.py
+This will launch the Simple Python Web Browser. The browser will open with Google as the default page.
+
+Usage
+Back Button: Click the Back button to go back to the previous page in the current tab.
+Forward Button: Click the Forward button to go forward to the next page in the current tab.
+Reload Button: Click the Reload button to reload the current page.
+Address Bar: Type a URL (e.g., https://www.example.com) into the address bar and press Enter to navigate to the website.
+How It Works
+The browser is built using PyQt5, a set of Python bindings for the Qt application framework. The browser displays web pages through the QWebEngineView widget, which is part of the PyQtWebEngine module.
+
+QMainWindow: This is the main window of the application.
+QWebEngineView: A widget that allows rendering of web pages inside the application window.
+QLineEdit: The address bar where the user can input a URL.
+QToolBar: A toolbar containing buttons for navigating (back, forward, reload).
+Troubleshooting
+1. PyQt5 and PyQtWebEngine Installation Issues
+If you face any installation issues, try upgrading pip:
+
+bash
+Copy code
+pip install --upgrade pip
+Then, install the dependencies again:
+
+bash
+Copy code
+pip install PyQt5 PyQtWebEngine
+2. Script Doesn't Launch
+Ensure you have the correct Python version installed.
+Check that the necessary dependencies are installed.
+License
+This project is licensed under the MIT License. See the LICENSE file for more information.
+
+Contributing
+If you want to contribute to this project, feel free to fork the repository, make changes, and submit a pull request. Any improvements, bug fixes, or feature suggestions are welcome!
+
+Contact
+If you have any questions, feel free to open an issue in the repository or contact the project maintainer.
